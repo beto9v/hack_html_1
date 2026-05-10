@@ -1,0 +1,90 @@
+:root {
+    --bg-blue: #93B5C9;
+    --bg-wine: #AB2849;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    position: relative;
+    min-height: 100vh;
+    background-color: #ffffff;
+    font-family: Arial, sans-serif;
+}
+
+/* ========== HEADER AZUL ========== */
+.header {
+    position: relative;
+    width: 100%;
+    height: 120px;
+    background-color: var(--bg-blue);
+}
+
+/* ========== FRANJA ROJA ANCHO COMPLETO ========== */
+.hero {
+    position: relative;
+    width: 100%;
+    height: 320px;
+    background-color: var(--bg-wine);
+}
+
+/* ========== CONTENIDO CON SIDEBAR ========== */
+.content-area {
+    position: relative;
+    width: 100%;
+    background-color: #ffffff;
+    padding-top: 20px;
+    /* Eliminamos min-height y padding-bottom */
+}
+
+/* Sidebar blanco */
+.sidebar {
+    position: absolute;
+    top: 20px;
+    left: 0;
+    width: 250px;
+    /* bottom: 0 - lo calculamos con la altura del content-area */
+    height: calc((85px + 15px) * 4 + 20px); /* 4 bloques + margen extra al final */
+    background-color: #ffffff;
+}
+
+/* Main con bloques rojos - usamos position relative en vez de absolute */
+.main {
+    position: relative;
+    margin-left: 250px;  /* Espacio para el sidebar */
+    padding-left: 0;
+    background-color: #ffffff;
+}
+
+.box {
+    position: relative;
+    width: 100%;
+    height: 85px;
+    background-color: var(--bg-wine);
+    margin-bottom: 15px;
+}
+
+/* El último bloque tiene margen extra para separar del footer */
+.box:last-child {
+    margin-bottom: 35px;  /* 15px normal + 20px extra de separación */
+}
+
+/* ========== FOOTER CON MARGEN ========== */
+.footer-wrapper {
+    position: relative;
+    width: 100%;
+    height: 100px;
+    background-color: #ffffff;
+    padding: 0 20px 20px 20px;
+}
+
+.footer {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    background-color: var(--bg-wine);
+}

@@ -1,0 +1,80 @@
+:root {
+    --bg-blue: #93B5C9;
+    --bg-wine: #AB2849;
+    --box-height: 140px;
+    --box-margin: 20px;
+    --main-padding: 20px;
+    --footer-gap: 20px;
+    --box-width: 73%;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background-color: #ffffff;
+    font-family: Arial, sans-serif;
+}
+
+/* ========== HEADER AZUL ========== */
+.header {
+    width: 100%;
+    height: 120px;
+    background-color: var(--bg-blue);
+}
+
+/* ========== FRANJA ROJA ANCHO COMPLETO ========== */
+.hero {
+    width: 100%;
+    height: 320px;
+    background-color: var(--bg-wine);
+}
+
+/* ========== CONTENIDO CON BLOQUES ========== */
+.content-area {
+    width: 100%;
+    background-color: #ffffff;
+    padding-top: var(--main-padding);
+    padding-bottom: var(--footer-gap);
+    /* Clearfix para contener los floats */
+    overflow: hidden;
+}
+
+/* Main con bloques rojos - ancho reducido */
+.main {
+    width: var(--box-width);
+    float: left;
+}
+
+.box {
+    width: 100%;
+    height: var(--box-height);
+    background-color: var(--bg-wine);
+    margin-bottom: var(--box-margin);
+    float: left;
+}
+
+/* El último bloque tiene margen extra */
+.box:last-child {
+    margin-bottom: calc(var(--box-margin) + var(--footer-gap));
+}
+
+/* ========== FOOTER CON MARGEN ========== */
+.footer-wrapper {
+    width: 100%;
+    height: 120px;
+    background-color: #ffffff;
+    padding: 0 30px 30px 30px;
+    /* Clearfix para que quede debajo de los floats */
+    clear: both;
+}
+
+.footer {
+    width: 100%;
+    height: 100%;
+    background-color: var(--bg-wine);
+}

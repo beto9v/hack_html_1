@@ -1,0 +1,70 @@
+:root {
+    --bg-blue: #93B5C9;
+    --bg-wine: #AB2849;
+    --box-height: 140px;
+    --box-margin: 20px;
+    --container-margin: 12%;
+    --gap: 10px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background-color: #ffffff;
+    font-family: Arial, sans-serif;
+}
+
+/* ========== HEADER AZUL ========== */
+.header {
+    width: 100%;
+    height: 120px;
+    background-color: var(--bg-blue);
+}
+
+/* ========== FRANJA ROJA ANCHO COMPLETO ========== */
+.hero {
+    width: 100%;
+    height: 320px;
+    background-color: var(--bg-wine);
+}
+
+/* ========== CONTENEDOR CENTRAL ========== */
+.container {
+    display: flex;
+    flex-direction: column;
+    margin: var(--box-margin) var(--container-margin);
+    gap: var(--box-margin);
+}
+
+/* Bloque ancho completo */
+.box {
+    height: var(--box-height);
+    background-color: var(--bg-wine);
+}
+
+.full {
+    width: 100%;
+}
+
+/* Fila con 2 bloques */
+.row {
+    display: flex;
+    gap: var(--gap);
+}
+
+.half {
+    flex: 1;
+}
+
+/* ========== FOOTER ANCHO COMPLETO ========== */
+.footer {
+    width: 100%;
+    height: 120px;
+    background-color: var(--bg-wine);
+    margin-top: var(--box-margin);
+}
